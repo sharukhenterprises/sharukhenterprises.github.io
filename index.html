@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sharukh Enterprises — Paddy trading and agricultural product enquiries.">
+  <title>SHARUKH ENTERPRISES | Paddy Trading</title>
+  <style>
+    :root { --black:#090909; --panel:#141414; --gold:#d6ad55; --gold-light:#f2d58d; --muted:#b9b4a8; --white:#f7f4ec; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--black); color:var(--white); font-family:Arial, Helvetica, sans-serif; line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1120px, 90%); margin:auto; }
+    header { position:sticky; top:0; z-index:10; background:rgba(9,9,9,.94); border-bottom:1px solid rgba(214,173,85,.25); backdrop-filter:blur(10px); }
+    nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { font-weight:800; letter-spacing:2px; color:var(--gold-light); font-size:1.05rem; }
+    .links { display:flex; gap:24px; flex-wrap:wrap; font-size:.9rem; color:#e8e1d2; }
+    .links a:hover { color:var(--gold-light); }
+    .hero { min-height:590px; display:grid; align-items:center; background:linear-gradient(90deg,rgba(0,0,0,.91),rgba(0,0,0,.58)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85') center/cover; }
+    .hero-content { padding:100px 0; max-width:720px; }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:4px; font-size:.78rem; font-weight:bold; }
+    h1 { font-size:clamp(2.7rem,7vw,5.6rem); line-height:1.03; letter-spacing:1px; margin:18px 0; }
+    h1 span, h2 span { color:var(--gold); }
+    .hero p { color:#e0dbd0; max-width:590px; font-size:1.1rem; }
+    .btn { display:inline-block; margin:18px 12px 0 0; padding:13px 23px; border:1px solid var(--gold); color:var(--black); background:var(--gold); font-weight:700; letter-spacing:.4px; }
+    .btn.outline { color:var(--gold-light); background:transparent; }
+    section { padding:82px 0; }
+    .section-tag { color:var(--gold); letter-spacing:3px; text-transform:uppercase; font-size:.75rem; font-weight:bold; }
+    h2 { font-size:clamp(2rem,4vw,3rem); margin:10px 0 18px; line-height:1.15; }
+    .intro { max-width:700px; color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:34px; }
+    .card { background:var(--panel); border:1px solid rgba(214,173,85,.22); padding:27px; }
+    .card .num { color:var(--gold); font-size:1.8rem; font-weight:800; }
+    .card h3 { margin:8px 0; color:var(--gold-light); }
+    .card p { color:var(--muted); margin-bottom:0; }
+    .about { background:#10100f; }
+    .about-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:50px; align-items:center; }
+    .photo { min-height:350px; background:linear-gradient(0deg,rgba(0,0,0,.18),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=1100&q=85') center/cover; border:1px solid rgba(214,173,85,.35); }
+    .note { border-left:3px solid var(--gold); padding:4px 0 4px 18px; color:var(--muted); margin-top:25px; }
+    .contact { background:linear-gradient(135deg,#17140d,#090909 65%); }
+    .contact-box { border:1px solid rgba(214,173,85,.35); padding:clamp(25px,5vw,48px); background:rgba(20,20,20,.72); }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; margin-top:25px; }
+    .contact-item { color:var(--muted); }
+    .contact-item strong { display:block; color:var(--gold-light); margin-bottom:5px; }
+    footer { border-top:1px solid rgba(214,173,85,.22); padding:25px 0; color:#aaa395; font-size:.85rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media(max-width:760px) {
+      nav { align-items:flex-start; flex-direction:column; padding:18px 0; }
+      .links { gap:14px; font-size:.82rem; }
+      .hero { min-height:530px; }
+      .cards, .about-grid, .contact-grid { grid-template-columns:1fr; }
+      section { padding:62px 0; }
+      .photo { min-height:260px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">SHARUKH ENTERPRISES</a>
+      <div class="links">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#business">Our Business</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-content">
+        <div class="eyebrow">Paddy Trading & Agricultural Products</div>
+        <h1>Built on <span>Trust.</span><br>Rooted in Agriculture.</h1>
+        <p>Welcome to Sharukh Enterprises. We are focused on paddy trading and building reliable business relationships through clear communication and dependable service.</p>
+        <a class="btn" href="#contact">MAKE AN ENQUIRY</a>
+        <a class="btn outline" href="#about">DISCOVER OUR BUSINESS</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-tag">Who We Are</div>
+        <h2>About <span>Sharukh Enterprises</span></h2>
+        <p class="intro">Sharukh Enterprises is a paddy trading business. Our aim is to connect with farmers, buyers and business partners while maintaining transparent communication and professional service.</p>
+        <p class="note">We believe strong agricultural trade begins with trust, honest dealings and long-term relationships.</p>
+      </div>
+      <div class="photo" role="img" aria-label="Agricultural rice grains"></div>
+    </div>
+  </section>
+
+  <section id="business">
+    <div class="wrap">
+      <div class="section-tag">What We Do</div>
+      <h2>Our <span>Business</span></h2>
+      <p class="intro">Our website is a place to learn about our trading business and contact us for product and supply enquiries.</p>
+      <div class="cards">
+        <article class="card"><div class="num">01</div><h3>Paddy Trading</h3><p>We buy and sell paddy, and welcome enquiries from farmers, buyers and trading partners.</p></article>
+        <article class="card"><div class="num">02</div><h3>Agricultural Trade</h3><p>Building connections with farmers, traders, buyers and other business partners.</p></article>
+        <article class="card"><div class="num">03</div><h3>Business Enquiries</h3><p>Contact us to discuss availability, quantity, pricing and trading requirements.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div class="section-tag">Get In Touch</div>
+        <h2>Let's <span>Connect</span></h2>
+        <p class="intro">For paddy trading enquiries or business discussions, please contact Sharukh Enterprises.</p>
+        <div class="contact-grid">
+          <div class="contact-item"><strong>Phone / WhatsApp</strong><a href="tel:+917892951470">+91 78929 51470</a> · <a href="https://wa.me/917892951470">Chat on WhatsApp</a></div>
+          <div class="contact-item"><strong>Business Location</strong>Kirtichandra, Arambagh, Hooghly, West Bengal, India</div>
+          <div class="contact-item"><strong>Email</strong>Please contact us by phone or WhatsApp</div>
+          <div class="contact-item"><strong>Business Hours</strong>Contact us for business enquiries</div>
+        </div>
+        <p style="margin-top:28px;color:var(--gold-light);font-weight:bold;">SHARUKH ENTERPRISES</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© <span id="year"></span> Sharukh Enterprises. All rights reserved.</span><span>Paddy Trading & Agricultural Products</span></div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
